@@ -1,2 +1,3 @@
 # life
 life and expériences 
+life can be pretty bizzar yet when it used it charmes on you ......
